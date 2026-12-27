@@ -2,13 +2,15 @@
   "applinks": {
     "details": [
       {
-        "appIDs": [
-          "978HR7Q5M9.com.stefanpetrovic.pivot-quiz.dev"
-        ],
+        "appIDs": ["978HR7Q5M9.com.stefanpetrovic.pivot-quiz.dev"],
         "components": [
-          {
-            "/": "/multiplayer/invite/*"
-          }
+          { "/": "/multiplayer/invite/*" }
+        ]
+      },
+      {
+        "appIDs": ["978HR7Q5M9.com.stefanpetrovic.pivot-quiz"],
+        "components": [
+          { "/": "/beta/multiplayer/invite/*" }
         ]
       }
     ]
